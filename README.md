@@ -1,6 +1,6 @@
 <div align="center">
 
-### killhiro · full-stack developer
+### hiro · full-stack developer
 
 2+ years in web development · microservices & high-load · maintainable code · shipping features from idea to production
 
