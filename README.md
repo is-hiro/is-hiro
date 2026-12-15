@@ -10,7 +10,7 @@
 
 <br>
 
-[𝕏](https://x.com/xkillhiro) · [Telegram](https://t.me/killhiro)
+[𝕏](https://x.com/xkillhiro) · [Telegram](https://t.me/killhiro) · [Website](https://killhiro.netlify.app/)
 
 </div>
 
